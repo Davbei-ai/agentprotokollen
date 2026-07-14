@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MCP – Model Context Protocol · Agentprotokollen.se</title>
+<meta name="description" content="Standarden som kopplar AI-agenter till verktyg och data. &quot;USB-uttaget&quot; för AI.">
+<style>
+:root{--blck:#1a2233;--txt:#2a3342;--dis:#5a6678;--acc:#2563eb;--bg:#fafbfd;
+--kort:#ffffff;--linje:#e5e9f0}
+*{box-sizing:border-box;margin:0}
+body{font-family:system-ui,-apple-system,'Segoe UI',sans-serif;background:var(--bg);
+color:var(--txt);line-height:1.7;font-size:17px}
+header{background:var(--blck);color:#fff;padding:18px 20px}
+header .inre,main,footer .inre{max-width:760px;margin:0 auto;padding:0 4px}
+header a{color:#fff;text-decoration:none;font-weight:650;letter-spacing:.01em}
+header .under{color:#9fb0c8;font-size:14px;margin-top:2px}
+main{padding:36px 20px 60px}
+h1{font-size:32px;line-height:1.25;letter-spacing:-.01em;color:var(--blck);margin:0 0 18px}
+h2{font-size:22px;color:var(--blck);margin:30px 0 10px}
+p{margin:12px 0}
+li{margin:7px 0 7px 22px}
+ol,ul{margin:12px 0}
+a{color:var(--acc)}
+strong{color:var(--blck)}
+em{color:var(--dis)}
+code{background:#eef1f6;padding:2px 6px;border-radius:5px;font-size:15px}
+.kortlista{display:grid;gap:14px;margin-top:26px}
+.kort{background:var(--kort);border:1px solid var(--linje);border-radius:12px;
+padding:18px 20px;text-decoration:none;display:block;transition:border-color .15s}
+.kort:hover{border-color:var(--acc)}
+.kort .kt{font-size:18px;font-weight:650;color:var(--blck)}
+.kort .kb{color:var(--dis);font-size:15px;margin-top:4px}
+.meta{color:var(--dis);font-size:14px;border-top:1px solid var(--linje);
+margin-top:36px;padding-top:14px}
+footer{background:#f0f3f8;color:var(--dis);font-size:14px;padding:22px 20px;line-height:1.6}
+</style>
+</head>
+<body>
+<header><div class="inre">
+  <a href="index.html">Agentprotokollen</a>
+  <div class="under">AI-agenternas nya spelregler, förklarade på svenska</div>
+</div></header>
+<main><div class="inre">
+<h1>MCP – Model Context Protocol</h1>
+<p><strong>En mening:</strong> MCP är den öppna standard som låter en AI-agent koppla in</p>
+<p>verktyg och datakällor – ungefär som ett USB-uttag där vilken pryl som</p>
+<p>helst passar.</p>
+<h2>Vem ligger bakom?</h2>
+<p>Anthropic (företaget bakom Claude) släppte MCP i november 2024 som öppen</p>
+<p>standard. Under 2025 anslöt sig i praktiken hela branschen – OpenAI, Google</p>
+<p>och tusentals verktygsbyggare. Idag är MCP det närmaste en de facto-standard</p>
+<p>agentvärlden har.</p>
+<h2>Hur fungerar det, enkelt?</h2>
+<ol>
+<li>Någon bygger en <strong>MCP-server</strong>: ett litet program som erbjuder verktyg</li>
+</ol>
+<p>   ("sök i vår databas", "skapa en faktura") eller data.</p>
+<ol>
+<li>Användaren kopplar in servern i sin AI-app (Claude, ChatGPT, Cursor …)</li>
+</ol>
+<p>   – ofta bara en rad i en konfigurationsfil.</p>
+<ol>
+<li>Agenten ser verktygen och använder dem själv när uppgiften kräver det.</li>
+</ol>
+<p>   Samma server fungerar i alla appar som talar MCP – det är hela poängen.</p>
+<h2>Varför det spelar roll för svenska företag</h2>
+<p>Har ditt företag data eller tjänster som kunder brukar fråga efter? En</p>
+<p>MCP-server gör dem direkt användbara inne i kundernas AI-verktyg, utan att</p>
+<p>du bygger en egen app. Exempel: en byrå kan erbjuda "slå upp kundens</p>
+<p>bokslut" som verktyg direkt i Claude. Den som finns i agentens verktygslåda</p>
+<p>blir vald – den som inte finns blir bortglömd.</p>
+<h2>Bra att veta</h2>
+<ul>
+<li>MCP-servrar kan köras lokalt (integritet) eller på nätet (räckvidd).</li>
+<li>Säkerhet: en agent med MCP-verktyg kan <em>göra</em> saker – ge bara åtkomst</li>
+</ul>
+<p>  du förstår, och var försiktig med servrar från okända källor.</p>
+<h2>Källor</h2>
+<ul>
+<li>Officiell sajt och dokumentation – modelcontextprotocol.io</li>
+<li>Anthropics lansering – anthropic.com/news/model-context-protocol</li>
+</ul>
+<div class="meta">Uppdaterad 14 juli 2026. Området rör sig snabbt – kontrollera
+källorna innan viktiga beslut. Skriven på enkel svenska, utan säljsnack.</div>
+</div></main>
+<footer><div class="inre">Ett fritt kunskapsregister om protokollen bakom
+AI-agent-ekonomin: MCP, A2A, x402, AP2, ACP och llms.txt.</div></footer>
+</body>
+</html>

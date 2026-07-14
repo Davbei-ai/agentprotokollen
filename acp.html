@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ACP – Agentic Commerce Protocol · Agentprotokollen.se</title>
+<meta name="description" content="OpenAI:s och Stripes standard som gör att man kan köpa saker direkt i ChatGPT - och vad &quot;agentisk handel&quot; betyder.">
+<style>
+:root{--blck:#1a2233;--txt:#2a3342;--dis:#5a6678;--acc:#2563eb;--bg:#fafbfd;
+--kort:#ffffff;--linje:#e5e9f0}
+*{box-sizing:border-box;margin:0}
+body{font-family:system-ui,-apple-system,'Segoe UI',sans-serif;background:var(--bg);
+color:var(--txt);line-height:1.7;font-size:17px}
+header{background:var(--blck);color:#fff;padding:18px 20px}
+header .inre,main,footer .inre{max-width:760px;margin:0 auto;padding:0 4px}
+header a{color:#fff;text-decoration:none;font-weight:650;letter-spacing:.01em}
+header .under{color:#9fb0c8;font-size:14px;margin-top:2px}
+main{padding:36px 20px 60px}
+h1{font-size:32px;line-height:1.25;letter-spacing:-.01em;color:var(--blck);margin:0 0 18px}
+h2{font-size:22px;color:var(--blck);margin:30px 0 10px}
+p{margin:12px 0}
+li{margin:7px 0 7px 22px}
+ol,ul{margin:12px 0}
+a{color:var(--acc)}
+strong{color:var(--blck)}
+em{color:var(--dis)}
+code{background:#eef1f6;padding:2px 6px;border-radius:5px;font-size:15px}
+.kortlista{display:grid;gap:14px;margin-top:26px}
+.kort{background:var(--kort);border:1px solid var(--linje);border-radius:12px;
+padding:18px 20px;text-decoration:none;display:block;transition:border-color .15s}
+.kort:hover{border-color:var(--acc)}
+.kort .kt{font-size:18px;font-weight:650;color:var(--blck)}
+.kort .kb{color:var(--dis);font-size:15px;margin-top:4px}
+.meta{color:var(--dis);font-size:14px;border-top:1px solid var(--linje);
+margin-top:36px;padding-top:14px}
+footer{background:#f0f3f8;color:var(--dis);font-size:14px;padding:22px 20px;line-height:1.6}
+</style>
+</head>
+<body>
+<header><div class="inre">
+  <a href="index.html">Agentprotokollen</a>
+  <div class="under">AI-agenternas nya spelregler, förklarade på svenska</div>
+</div></header>
+<main><div class="inre">
+<h1>ACP – Agentic Commerce Protocol</h1>
+<p><strong>En mening:</strong> ACP är protokollet bakom "köp direkt i ChatGPT" – standarden</p>
+<p>som låter en butik ta emot beställningar från en AI-assistent utan att</p>
+<p>kunden någonsin besöker butikens sajt.</p>
+<h2>Vem ligger bakom?</h2>
+<p>OpenAI och Stripe presenterade ACP hösten 2025, samtidigt som ChatGPT fick</p>
+<p><strong>Instant Checkout</strong>: användaren frågar efter en produkt, får förslag och</p>
+<p>slutför köpet i chatten. Butiken behåller kundrelationen och betalningen</p>
+<p>går genom butikens vanliga system.</p>
+<p>*(Namnkrock att känna till: det finns även ett kryptoprojekt som kallar</p>
+<p>sitt protokoll ACP. Menar någon "ACP" i handelssammanhang är det nästan</p>
+<p>alltid OpenAI/Stripe-spåret.)*</p>
+<h2>Hur fungerar det, enkelt?</h2>
+<ol>
+<li>Butiken publicerar sitt sortiment i ACP-format (produktflöde) och</li>
+</ol>
+<p>   implementerar ett checkout-API.</p>
+<ol>
+<li>AI-assistenten visar produkten för användaren, som godkänner köpet.</li>
+<li>Beställningen skickas till butiken med en säker betalreferens</li>
+</ol>
+<p>   (Stripes "Shared Payment Token") – butiken behandlar den som vilken</p>
+<p>   order som helst.</p>
+<h2>Skillnaden mot AP2 och x402</h2>
+<p>Alla tre handlar om agentköp men på olika nivåer: <strong>ACP</strong> = färdig</p>
+<p>köpupplevelse inne i ChatGPT (butik ↔ assistent), <strong><a href="ap2.html">AP2</a></strong> =</p>
+<p>fullmakts- och bevisstandarden (vem godkände vad), <strong><a href="x402.html">x402</a></strong> =</p>
+<p>rå maskinbetalning per API-anrop (ingen människa alls).</p>
+<h2>Varför det spelar roll för svenska företag</h2>
+<p>ChatGPT har hundratals miljoner användare. När Instant Checkout rullar ut</p>
+<p>bredare i Europa blir frågan för varje e-handlare: *finns mina produkter</p>
+<p>där kunden frågar?* Den som är med i produktflödena tidigt syns när</p>
+<p>konkurrenterna inte gör det. Håll koll via Stripe – de är bryggan för</p>
+<p>svenska handlare.</p>
+<h2>Källor</h2>
+<ul>
+<li>OpenAI: Instant Checkout / ACP – openai.com/index/buy-it-in-chatgpt</li>
+<li>Stripe – stripe.com/newsroom (hösten 2025)</li>
+</ul>
+<div class="meta">Uppdaterad 14 juli 2026. Området rör sig snabbt – kontrollera
+källorna innan viktiga beslut. Skriven på enkel svenska, utan säljsnack.</div>
+</div></main>
+<footer><div class="inre">Ett fritt kunskapsregister om protokollen bakom
+AI-agent-ekonomin: MCP, A2A, x402, AP2, ACP och llms.txt.</div></footer>
+</body>
+</html>

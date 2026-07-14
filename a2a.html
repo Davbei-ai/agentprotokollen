@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A2A – Agent2Agent Protocol · Agentprotokollen.se</title>
+<meta name="description" content="Standarden som låter AI-agenter hitta varandra och samarbeta - agenternas gemensamma språk.">
+<style>
+:root{--blck:#1a2233;--txt:#2a3342;--dis:#5a6678;--acc:#2563eb;--bg:#fafbfd;
+--kort:#ffffff;--linje:#e5e9f0}
+*{box-sizing:border-box;margin:0}
+body{font-family:system-ui,-apple-system,'Segoe UI',sans-serif;background:var(--bg);
+color:var(--txt);line-height:1.7;font-size:17px}
+header{background:var(--blck);color:#fff;padding:18px 20px}
+header .inre,main,footer .inre{max-width:760px;margin:0 auto;padding:0 4px}
+header a{color:#fff;text-decoration:none;font-weight:650;letter-spacing:.01em}
+header .under{color:#9fb0c8;font-size:14px;margin-top:2px}
+main{padding:36px 20px 60px}
+h1{font-size:32px;line-height:1.25;letter-spacing:-.01em;color:var(--blck);margin:0 0 18px}
+h2{font-size:22px;color:var(--blck);margin:30px 0 10px}
+p{margin:12px 0}
+li{margin:7px 0 7px 22px}
+ol,ul{margin:12px 0}
+a{color:var(--acc)}
+strong{color:var(--blck)}
+em{color:var(--dis)}
+code{background:#eef1f6;padding:2px 6px;border-radius:5px;font-size:15px}
+.kortlista{display:grid;gap:14px;margin-top:26px}
+.kort{background:var(--kort);border:1px solid var(--linje);border-radius:12px;
+padding:18px 20px;text-decoration:none;display:block;transition:border-color .15s}
+.kort:hover{border-color:var(--acc)}
+.kort .kt{font-size:18px;font-weight:650;color:var(--blck)}
+.kort .kb{color:var(--dis);font-size:15px;margin-top:4px}
+.meta{color:var(--dis);font-size:14px;border-top:1px solid var(--linje);
+margin-top:36px;padding-top:14px}
+footer{background:#f0f3f8;color:var(--dis);font-size:14px;padding:22px 20px;line-height:1.6}
+</style>
+</head>
+<body>
+<header><div class="inre">
+  <a href="index.html">Agentprotokollen</a>
+  <div class="under">AI-agenternas nya spelregler, förklarade på svenska</div>
+</div></header>
+<main><div class="inre">
+<h1>A2A – Agent2Agent Protocol</h1>
+<p><strong>En mening:</strong> A2A är protokollet som låter två AI-agenter – byggda av</p>
+<p>olika företag, på olika teknik – hitta varandra, presentera sig och lösa</p>
+<p>uppgifter ihop.</p>
+<h2>Vem ligger bakom?</h2>
+<p>Google lanserade A2A i april 2025 med ett femtiotal partnerföretag, och</p>
+<p>lämnade senare över protokollet till Linux Foundation – ett vanligt drag</p>
+<p>för att göra en standard neutral så att även konkurrenter vågar bygga på</p>
+<p>den.</p>
+<h2>Hur fungerar det, enkelt?</h2>
+<ol>
+<li>Varje agent publicerar ett <strong>agentkort</strong> (Agent Card): en liten</li>
+</ol>
+<p>   maskinläsbar visitkortsfil som berättar vad agenten kan, var den nås</p>
+<p>   och hur man autentiserar sig.</p>
+<ol>
+<li>En agent som behöver hjälp läser kortet och skickar en <strong>uppgift</strong></li>
+</ol>
+<p>   (task) till den andra agenten.</p>
+<ol>
+<li>Agenterna växlar meddelanden tills uppgiften är löst – med statusar,</li>
+</ol>
+<p>   delresultat och färdigt svar i strukturerad form.</p>
+<h2>Skillnaden mot MCP</h2>
+<p>Lätt att blanda ihop: <strong>MCP kopplar en agent till verktyg</strong> (agent → sak),</p>
+<p><strong>A2A kopplar agenter till varandra</strong> (agent → agent). De konkurrerar inte</p>
+<p>– en agent kan använda MCP för sina verktyg och A2A för att anlita en</p>
+<p>kollega.</p>
+<h2>Varför det spelar roll för svenska företag</h2>
+<p>När agenter anlitar varandra uppstår en ny sorts marknad: ditt företags</p>
+<p>agent kan bli <em>underleverantör</em> till någon annans. En redovisningsagent kan</p>
+<p>anlitas av en upphandlingsagent som anlitas av en inköpsagent. Den som</p>
+<p>publicerar ett agentkort tidigt finns med när kedjorna byggs.</p>
+<h2>Källor</h2>
+<ul>
+<li>Officiell spec – a2a-protocol.org / github.com/a2aproject/A2A</li>
+<li>Googles lansering – developers.googleblog.com (april 2025)</li>
+</ul>
+<div class="meta">Uppdaterad 14 juli 2026. Området rör sig snabbt – kontrollera
+källorna innan viktiga beslut. Skriven på enkel svenska, utan säljsnack.</div>
+</div></main>
+<footer><div class="inre">Ett fritt kunskapsregister om protokollen bakom
+AI-agent-ekonomin: MCP, A2A, x402, AP2, ACP och llms.txt.</div></footer>
+</body>
+</html>

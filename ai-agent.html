@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vad är en AI-agent? · Agentprotokollen.se</title>
+<meta name="description" content="Grunden först - vad en AI-agent är, på enkel svenska, och varför alla protokoll nedan finns.">
+<style>
+:root{--blck:#1a2233;--txt:#2a3342;--dis:#5a6678;--acc:#2563eb;--bg:#fafbfd;
+--kort:#ffffff;--linje:#e5e9f0}
+*{box-sizing:border-box;margin:0}
+body{font-family:system-ui,-apple-system,'Segoe UI',sans-serif;background:var(--bg);
+color:var(--txt);line-height:1.7;font-size:17px}
+header{background:var(--blck);color:#fff;padding:18px 20px}
+header .inre,main,footer .inre{max-width:760px;margin:0 auto;padding:0 4px}
+header a{color:#fff;text-decoration:none;font-weight:650;letter-spacing:.01em}
+header .under{color:#9fb0c8;font-size:14px;margin-top:2px}
+main{padding:36px 20px 60px}
+h1{font-size:32px;line-height:1.25;letter-spacing:-.01em;color:var(--blck);margin:0 0 18px}
+h2{font-size:22px;color:var(--blck);margin:30px 0 10px}
+p{margin:12px 0}
+li{margin:7px 0 7px 22px}
+ol,ul{margin:12px 0}
+a{color:var(--acc)}
+strong{color:var(--blck)}
+em{color:var(--dis)}
+code{background:#eef1f6;padding:2px 6px;border-radius:5px;font-size:15px}
+.kortlista{display:grid;gap:14px;margin-top:26px}
+.kort{background:var(--kort);border:1px solid var(--linje);border-radius:12px;
+padding:18px 20px;text-decoration:none;display:block;transition:border-color .15s}
+.kort:hover{border-color:var(--acc)}
+.kort .kt{font-size:18px;font-weight:650;color:var(--blck)}
+.kort .kb{color:var(--dis);font-size:15px;margin-top:4px}
+.meta{color:var(--dis);font-size:14px;border-top:1px solid var(--linje);
+margin-top:36px;padding-top:14px}
+footer{background:#f0f3f8;color:var(--dis);font-size:14px;padding:22px 20px;line-height:1.6}
+</style>
+</head>
+<body>
+<header><div class="inre">
+  <a href="index.html">Agentprotokollen</a>
+  <div class="under">AI-agenternas nya spelregler, förklarade på svenska</div>
+</div></header>
+<main><div class="inre">
+<h1>Vad är en AI-agent?</h1>
+<p>En vanlig AI-chatt svarar på frågor. En <strong>AI-agent</strong> gör saker: den kan läsa</p>
+<p>filer, söka på webben, boka, beställa, jämföra priser och anropa andra</p>
+<p>system – på egen hand, i flera steg, tills uppgiften är löst.</p>
+<p>Skillnaden låter liten men är enorm. En chatt är en rådgivare. En agent är</p>
+<p>en medarbetare.</p>
+<h2>Varför pratar alla om protokoll nu?</h2>
+<p>När agenter började <em>göra</em> saker uppstod tre praktiska frågor:</p>
+<ol>
+<li><strong>Hur kopplar agenten in verktyg och data?</strong> (svar: <a href="mcp.html">MCP</a>)</li>
+<li><strong>Hur pratar agenter med varandra?</strong> (svar: <a href="a2a.html">A2A</a>)</li>
+<li><strong>Hur betalar en agent för något?</strong> (svar: <a href="x402.html">x402</a>, <a href="ap2.html">AP2</a> och <a href="acp.html">ACP</a>)</li>
+</ol>
+<p>Precis som webben behövde HTTP och e-posten behövde SMTP, behöver</p>
+<p>agent-ekonomin gemensamma spelregler. De protokollen håller på att sättas</p>
+<p>just nu – och det är därför det här registret finns.</p>
+<h2>Vad betyder det för ett svenskt företag?</h2>
+<p>Inom kort är "kunden" som besöker din tjänst allt oftare någons AI-agent:</p>
+<p>den letar upp information, jämför alternativ och genomför köp åt sin</p>
+<p>människa. Företag vars data och tjänster är **läsbara och köpbara för</p>
+<p>agenter** hamnar först i kön. Det är samma skifte som när företag skaffade</p>
+<p>hemsida (90-talet) och blev sökbara på Google (00-talet) – fast för agenter.</p>
+<h2>Källor</h2>
+<ul>
+<li>Anthropic: "Building effective agents" – anthropic.com/research</li>
+<li>Model Context Protocol – modelcontextprotocol.io</li>
+</ul>
+<div class="meta">Uppdaterad 14 juli 2026. Området rör sig snabbt – kontrollera
+källorna innan viktiga beslut. Skriven på enkel svenska, utan säljsnack.</div>
+</div></main>
+<footer><div class="inre">Ett fritt kunskapsregister om protokollen bakom
+AI-agent-ekonomin: MCP, A2A, x402, AP2, ACP och llms.txt.</div></footer>
+</body>
+</html>

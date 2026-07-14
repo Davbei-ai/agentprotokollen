@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://davbei-ai.github.io/agentprotokollen/sitemap.xml

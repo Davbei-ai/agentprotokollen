@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>x402 – betalningar för maskiner · Agentprotokollen.se</title>
+<meta name="description" content="Protokollet som låter AI-agenter betala för data och tjänster automatiskt, per anrop, utan konton eller kort.">
+<style>
+:root{--blck:#1a2233;--txt:#2a3342;--dis:#5a6678;--acc:#2563eb;--bg:#fafbfd;
+--kort:#ffffff;--linje:#e5e9f0}
+*{box-sizing:border-box;margin:0}
+body{font-family:system-ui,-apple-system,'Segoe UI',sans-serif;background:var(--bg);
+color:var(--txt);line-height:1.7;font-size:17px}
+header{background:var(--blck);color:#fff;padding:18px 20px}
+header .inre,main,footer .inre{max-width:760px;margin:0 auto;padding:0 4px}
+header a{color:#fff;text-decoration:none;font-weight:650;letter-spacing:.01em}
+header .under{color:#9fb0c8;font-size:14px;margin-top:2px}
+main{padding:36px 20px 60px}
+h1{font-size:32px;line-height:1.25;letter-spacing:-.01em;color:var(--blck);margin:0 0 18px}
+h2{font-size:22px;color:var(--blck);margin:30px 0 10px}
+p{margin:12px 0}
+li{margin:7px 0 7px 22px}
+ol,ul{margin:12px 0}
+a{color:var(--acc)}
+strong{color:var(--blck)}
+em{color:var(--dis)}
+code{background:#eef1f6;padding:2px 6px;border-radius:5px;font-size:15px}
+.kortlista{display:grid;gap:14px;margin-top:26px}
+.kort{background:var(--kort);border:1px solid var(--linje);border-radius:12px;
+padding:18px 20px;text-decoration:none;display:block;transition:border-color .15s}
+.kort:hover{border-color:var(--acc)}
+.kort .kt{font-size:18px;font-weight:650;color:var(--blck)}
+.kort .kb{color:var(--dis);font-size:15px;margin-top:4px}
+.meta{color:var(--dis);font-size:14px;border-top:1px solid var(--linje);
+margin-top:36px;padding-top:14px}
+footer{background:#f0f3f8;color:var(--dis);font-size:14px;padding:22px 20px;line-height:1.6}
+</style>
+</head>
+<body>
+<header><div class="inre">
+  <a href="index.html">Agentprotokollen</a>
+  <div class="under">AI-agenternas nya spelregler, förklarade på svenska</div>
+</div></header>
+<main><div class="inre">
+<h1>x402 – betalningar för maskiner</h1>
+<p><strong>En mening:</strong> x402 låter en AI-agent betala för något direkt i själva</p>
+<p>webbanropet – småbelopp, på sekunder, utan konto, faktura eller kortnummer.</p>
+<h2>Historien bakom namnet</h2>
+<p>När webben byggdes på 90-talet reserverades felkoden **HTTP 402 "Payment</p>
+<p>Required"** för framtiden – i trettio år stod den oanvänd. x402 (lanserat</p>
+<p>av Coinbase i maj 2025) väcker den till liv: servern svarar "402 – det här</p>
+<p>kostar 0,05 dollar", agenten betalar med stabil digital valuta (USDC) och</p>
+<p>frågar igen med kvittot bifogat. Klart.</p>
+<h2>Hur fungerar det, enkelt?</h2>
+<ol>
+<li>Agenten anropar ett API → får svar <strong>402</strong> med ett maskinläsbart</li>
+</ol>
+<p>   prisbesked (belopp, valuta, mottagaradress).</p>
+<ol>
+<li>Agenten betalar från sin digitala plånbok – transaktionen tar sekunder</li>
+</ol>
+<p>   och kostar bråkdelar av öre i avgift.</p>
+<ol>
+<li>Agenten anropar igen med kvittot i ett HTTP-huvud (<code>X-PAYMENT</code>),</li>
+</ol>
+<p>   servern verifierar och levererar varan.</p>
+<p>Priset kan vara löjligt litet (öre per anrop) – det är hela poängen.</p>
+<p>Mikrobetalningar har aldrig fungerat för människor (för mycket klickande),</p>
+<p>men maskiner klickar gratis.</p>
+<h2>Varför det spelar roll för svenska företag</h2>
+<p>Data och tjänster som idag är "för små att fakturera" blir plötsligt</p>
+<p>säljbara: ett uppslag, en analys, en sökning i taget. Kunden är någons</p>
+<p>agent som hittar tjänsten i en katalog och betalar utan att någon människa</p>
+<p>är inblandad. Ärlig brasklapp: ekosystemet är ungt – tekniken fungerar,</p>
+<p>men mängden agenter som faktiskt <em>spenderar</em> pengar är ännu liten och</p>
+<p>växande.</p>
+<h2>Källor</h2>
+<ul>
+<li>Officiell sajt – x402.org</li>
+<li>Coinbase-repot – github.com/coinbase/x402</li>
+</ul>
+<div class="meta">Uppdaterad 14 juli 2026. Området rör sig snabbt – kontrollera
+källorna innan viktiga beslut. Skriven på enkel svenska, utan säljsnack.</div>
+</div></main>
+<footer><div class="inre">Ett fritt kunskapsregister om protokollen bakom
+AI-agent-ekonomin: MCP, A2A, x402, AP2, ACP och llms.txt.</div></footer>
+</body>
+</html>

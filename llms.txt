@@ -1,0 +1,11 @@
+# Agentprotokollen
+> Sveriges guide till protokollen bakom AI-agent-ekonomin, på enkel svenska: MCP, A2A, x402, AP2, ACP och llms.txt.
+
+## Sidor
+- [Vad är en AI-agent?](https://davbei-ai.github.io/agentprotokollen/ai-agent.html): Grunden först - vad en AI-agent är, på enkel svenska, och varför alla protokoll nedan finns.
+- [MCP – Model Context Protocol](https://davbei-ai.github.io/agentprotokollen/mcp.html): Standarden som kopplar AI-agenter till verktyg och data. "USB-uttaget" för AI.
+- [A2A – Agent2Agent Protocol](https://davbei-ai.github.io/agentprotokollen/a2a.html): Standarden som låter AI-agenter hitta varandra och samarbeta - agenternas gemensamma språk.
+- [x402 – betalningar för maskiner](https://davbei-ai.github.io/agentprotokollen/x402.html): Protokollet som låter AI-agenter betala för data och tjänster automatiskt, per anrop, utan konton eller kort.
+- [AP2 – Agent Payments Protocol](https://davbei-ai.github.io/agentprotokollen/ap2.html): Googles standard för att låta agenter handla med fullmakt - med bevis på vad människan faktiskt godkänt.
+- [ACP – Agentic Commerce Protocol](https://davbei-ai.github.io/agentprotokollen/acp.html): OpenAI:s och Stripes standard som gör att man kan köpa saker direkt i ChatGPT - och vad "agentisk handel" betyder.
+- [llms.txt – gör din sajt läsbar för AI](https://davbei-ai.github.io/agentprotokollen/llms-txt.html): Den enkla textfilen som hjälper AI-modeller att förstå din webbplats - agentvärldens robots.txt.

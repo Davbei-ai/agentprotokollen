@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AP2 – Agent Payments Protocol · Agentprotokollen.se</title>
+<meta name="description" content="Googles standard för att låta agenter handla med fullmakt - med bevis på vad människan faktiskt godkänt.">
+<style>
+:root{--blck:#1a2233;--txt:#2a3342;--dis:#5a6678;--acc:#2563eb;--bg:#fafbfd;
+--kort:#ffffff;--linje:#e5e9f0}
+*{box-sizing:border-box;margin:0}
+body{font-family:system-ui,-apple-system,'Segoe UI',sans-serif;background:var(--bg);
+color:var(--txt);line-height:1.7;font-size:17px}
+header{background:var(--blck);color:#fff;padding:18px 20px}
+header .inre,main,footer .inre{max-width:760px;margin:0 auto;padding:0 4px}
+header a{color:#fff;text-decoration:none;font-weight:650;letter-spacing:.01em}
+header .under{color:#9fb0c8;font-size:14px;margin-top:2px}
+main{padding:36px 20px 60px}
+h1{font-size:32px;line-height:1.25;letter-spacing:-.01em;color:var(--blck);margin:0 0 18px}
+h2{font-size:22px;color:var(--blck);margin:30px 0 10px}
+p{margin:12px 0}
+li{margin:7px 0 7px 22px}
+ol,ul{margin:12px 0}
+a{color:var(--acc)}
+strong{color:var(--blck)}
+em{color:var(--dis)}
+code{background:#eef1f6;padding:2px 6px;border-radius:5px;font-size:15px}
+.kortlista{display:grid;gap:14px;margin-top:26px}
+.kort{background:var(--kort);border:1px solid var(--linje);border-radius:12px;
+padding:18px 20px;text-decoration:none;display:block;transition:border-color .15s}
+.kort:hover{border-color:var(--acc)}
+.kort .kt{font-size:18px;font-weight:650;color:var(--blck)}
+.kort .kb{color:var(--dis);font-size:15px;margin-top:4px}
+.meta{color:var(--dis);font-size:14px;border-top:1px solid var(--linje);
+margin-top:36px;padding-top:14px}
+footer{background:#f0f3f8;color:var(--dis);font-size:14px;padding:22px 20px;line-height:1.6}
+</style>
+</head>
+<body>
+<header><div class="inre">
+  <a href="index.html">Agentprotokollen</a>
+  <div class="under">AI-agenternas nya spelregler, förklarade på svenska</div>
+</div></header>
+<main><div class="inre">
+<h1>AP2 – Agent Payments Protocol</h1>
+<p><strong>En mening:</strong> AP2 är standarden som gör agentköp <em>juridiskt tryggare</em> –</p>
+<p>den bevisar i efterhand exakt vad människan gav sin agent fullmakt att köpa.</p>
+<h2>Vem ligger bakom?</h2>
+<p>Google lanserade AP2 i september 2025 tillsammans med ett sextiotal</p>
+<p>partners – bland dem Mastercard, PayPal och American Express. Det är</p>
+<p>betalvärldens tunga aktörer som förbereder sig för att kunden snart är en</p>
+<p>agent.</p>
+<h2>Nyckelidén: mandat</h2>
+<p>Det svåra med agentköp är inte tekniken utan <strong>förtroendet</strong>: tänk om</p>
+<p>agenten köper fel? AP2 löser det med signerade <strong>mandat</strong> i tre steg:</p>
+<ol>
+<li><strong>Uppdragsmandat</strong> – "hitta vinterdäck under 4 000 kr" (vad människan</li>
+</ol>
+<p>   bad om).</p>
+<ol>
+<li><strong>Varukorgsmandat</strong> – "de här däcken, till det här priset" (vad agenten</li>
+</ol>
+<p>   valde, låst före köpet).</p>
+<ol>
+<li><strong>Betalningsmandat</strong> – själva betalningen, kopplad till de två första.</li>
+</ol>
+<p>Blir det tvist finns en obruten beviskedja: vad bad du om, vad valdes,</p>
+<p>vad betalades. Ingen part kan skylla på "AI:n hittade på".</p>
+<h2>Hur förhåller sig AP2 till x402 och ACP?</h2>
+<ul>
+<li><a href="x402.html">x402</a> är <em>betalskenan</em> (hur pengarna flyttas, maskin till maskin).</li>
+<li><strong>AP2</strong> är <em>fullmakten och beviskedjan</em> (vem godkände vad) – och kan</li>
+</ul>
+<p>  använda x402 eller vanliga kort som skena.</p>
+<ul>
+<li><a href="acp.html">ACP</a> är OpenAI/Stripes motsvarande spår in i ChatGPT.</li>
+</ul>
+<h2>Varför det spelar roll för svenska företag</h2>
+<p>E-handlare: när agentköpen kommer vill du kunna ta emot dem utan att</p>
+<p>drunkna i tvister. AP2-mandaten är svaret på "hur vet jag att agenten fick</p>
+<p>köpa det här?" – håll koll på när Stripe/Klarna/Adyen-lagret gör det</p>
+<p>tillgängligt i Sverige.</p>
+<h2>Källor</h2>
+<ul>
+<li>Officiellt repo – github.com/google-agentic-commerce/AP2</li>
+<li>Googles lansering – cloud.google.com/blog (september 2025)</li>
+</ul>
+<div class="meta">Uppdaterad 14 juli 2026. Området rör sig snabbt – kontrollera
+källorna innan viktiga beslut. Skriven på enkel svenska, utan säljsnack.</div>
+</div></main>
+<footer><div class="inre">Ett fritt kunskapsregister om protokollen bakom
+AI-agent-ekonomin: MCP, A2A, x402, AP2, ACP och llms.txt.</div></footer>
+</body>
+</html>
